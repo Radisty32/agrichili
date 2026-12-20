@@ -1,16 +1,33 @@
-# agrichili
+# AgriChili Monitor
 
-A new Flutter project.
+Repositori ini berisi seluruh berkas penelitian, referensi, dan kode sumber aplikasi **AgriChili Monitor** (aplikasi monitoring kelembaban tanah dan kontrol irigasi berbasis IoT pada budidaya cabai merah menggunakan Flutter).
 
-## Getting Started
+## Judul Penelitian
+> **Otomatisasi *Regression Testing* dan *Smoke Testing* pada Pengembangan Aplikasi AgriChili Monitor Menggunakan Flutter Test Framework**
 
-This project is a starting point for a Flutter application.
+## Struktur Repositori
 
-A few resources to get you started if this is your first Flutter project:
+```text
+.
+├── penelitian/   # Dokumen penelitian (PRD, test plan, laporan, hasil pengujian)
+├── referensi/    # Daftar pustaka, jurnal/paper, dan dokumentasi pendukung
+└── aplikasi/     # Kode sumber aplikasi Flutter (AgriChili Monitor) & automated tests
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Menjalankan Aplikasi & Pengujian
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Semua perintah Flutter dijalankan dari dalam folder `aplikasi/`:
+
+```bash
+cd aplikasi
+flutter pub get
+flutter run
+```
+
+Untuk menjalankan analisis statis dan pengujian otomatis:
+
+```bash
+cd aplikasi
+flutter analyze
+flutter test
+```
